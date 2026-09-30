@@ -1,0 +1,39 @@
+*{
+    margin : 0;
+    padding : 0;
+}
+#mid{
+    margin-left : 750px;
+}
+#userTask {
+    height : 35px;
+    width : 360px;
+    margin-top :40px;
+    margin-left: 750px;
+    background-color: red;
+    color : white;
+    border: none;
+    border-radius : 8px;
+}
+#add{
+    width : 50px;
+    height : 35px;
+    background-color: red;
+    color : white;
+    border : none;
+    border-radius :  8px ;
+}
+#userTask:hover {
+opacity : 0.5;
+cursor : text cursor;
+}
+#add:hover {
+    opacity : 0.5;
+    cursor: text cursor;
+}
+#collection {
+    margin-top : 0px;
+    margin-left: 14px;
+    color :purple;
+    font-size: 40px;
+}
